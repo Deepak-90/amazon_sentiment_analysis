@@ -1,0 +1,951 @@
+{
+  "n_train": 336,
+  "n_val": 72,
+  "n_test": 72,
+  "models": {
+    "Majority": {
+      "model_name": "Majority",
+      "model_family": "Baseline",
+      "best_hyperparameters": {
+        "strategy": "most_frequent"
+      },
+      "train_time_seconds": 0.0019,
+      "tuning_wall_time_seconds": 0.0019,
+      "peak_ram_mb": 330.04,
+      "num_parameters": 1,
+      "vocab_size": 0,
+      "model_disk_mb": 0.0004,
+      "model_rel_path": "artifacts/models/majority_baseline.joblib",
+      "val_metrics": {
+        "n_samples": 72,
+        "macro_f1": 0.333333,
+        "accuracy": 0.5,
+        "negative_class_0": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.666667,
+          "support": 36
+        },
+        "positive_class_1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 36
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Negative (0)",
+            "Positive (1)"
+          ],
+          "matrix": [
+            [
+              36,
+              0
+            ],
+            [
+              36,
+              0
+            ]
+          ],
+          "tn": 36,
+          "fp": 0,
+          "fn": 36,
+          "tp": 0
+        }
+      },
+      "test_metrics": {
+        "n_samples": 72,
+        "macro_f1": 0.333333,
+        "accuracy": 0.5,
+        "negative_class_0": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.666667,
+          "support": 36
+        },
+        "positive_class_1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 36
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Negative (0)",
+            "Positive (1)"
+          ],
+          "matrix": [
+            [
+              36,
+              0
+            ],
+            [
+              36,
+              0
+            ]
+          ],
+          "tn": 36,
+          "fp": 0,
+          "fn": 36,
+          "tp": 0
+        }
+      }
+    },
+    "TF-IDF-LR": {
+      "model_name": "TF-IDF-LR",
+      "model_family": "TF-IDF Classical",
+      "best_hyperparameters": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 25000,
+        "min_df": 2,
+        "C": 4.0
+      },
+      "tuning_grid_log": [
+        {
+          "ngram_range": [
+            1,
+            1
+          ],
+          "max_features": 25000,
+          "C": 0.25,
+          "val_macro_f1": 0.847193
+        },
+        {
+          "ngram_range": [
+            1,
+            1
+          ],
+          "max_features": 25000,
+          "C": 1.0,
+          "val_macro_f1": 0.861004
+        },
+        {
+          "ngram_range": [
+            1,
+            1
+          ],
+          "max_features": 25000,
+          "C": 4.0,
+          "val_macro_f1": 0.833333
+        },
+        {
+          "ngram_range": [
+            1,
+            1
+          ],
+          "max_features": 50000,
+          "C": 0.25,
+          "val_macro_f1": 0.847193
+        },
+        {
+          "ngram_range": [
+            1,
+            1
+          ],
+          "max_features": 50000,
+          "C": 1.0,
+          "val_macro_f1": 0.861004
+        },
+        {
+          "ngram_range": [
+            1,
+            1
+          ],
+          "max_features": 50000,
+          "C": 4.0,
+          "val_macro_f1": 0.833333
+        },
+        {
+          "ngram_range": [
+            1,
+            2
+          ],
+          "max_features": 25000,
+          "C": 0.25,
+          "val_macro_f1": 0.861004
+        },
+        {
+          "ngram_range": [
+            1,
+            2
+          ],
+          "max_features": 25000,
+          "C": 1.0,
+          "val_macro_f1": 0.861004
+        },
+        {
+          "ngram_range": [
+            1,
+            2
+          ],
+          "max_features": 25000,
+          "C": 4.0,
+          "val_macro_f1": 0.861111
+        },
+        {
+          "ngram_range": [
+            1,
+            2
+          ],
+          "max_features": 50000,
+          "C": 0.25,
+          "val_macro_f1": 0.861004
+        },
+        {
+          "ngram_range": [
+            1,
+            2
+          ],
+          "max_features": 50000,
+          "C": 1.0,
+          "val_macro_f1": 0.861004
+        },
+        {
+          "ngram_range": [
+            1,
+            2
+          ],
+          "max_features": 50000,
+          "C": 4.0,
+          "val_macro_f1": 0.861111
+        }
+      ],
+      "train_time_seconds": 0.2494,
+      "tuning_wall_time_seconds": 0.2981,
+      "peak_ram_mb": 337.67,
+      "num_parameters": 3063,
+      "vocab_size": 3062,
+      "model_disk_mb": 0.0505,
+      "model_rel_path": "artifacts/models/tf_idf_lr.joblib",
+      "val_metrics": {
+        "n_samples": 72,
+        "macro_f1": 0.861111,
+        "accuracy": 0.861111,
+        "negative_class_0": {
+          "precision": 0.861111,
+          "recall": 0.861111,
+          "f1": 0.861111,
+          "support": 36
+        },
+        "positive_class_1": {
+          "precision": 0.861111,
+          "recall": 0.861111,
+          "f1": 0.861111,
+          "support": 36
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Negative (0)",
+            "Positive (1)"
+          ],
+          "matrix": [
+            [
+              31,
+              5
+            ],
+            [
+              5,
+              31
+            ]
+          ],
+          "tn": 31,
+          "fp": 5,
+          "fn": 5,
+          "tp": 31
+        }
+      },
+      "test_metrics": {
+        "n_samples": 72,
+        "macro_f1": 0.791304,
+        "accuracy": 0.791667,
+        "negative_class_0": {
+          "precision": 0.769231,
+          "recall": 0.833333,
+          "f1": 0.8,
+          "support": 36
+        },
+        "positive_class_1": {
+          "precision": 0.818182,
+          "recall": 0.75,
+          "f1": 0.782609,
+          "support": 36
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Negative (0)",
+            "Positive (1)"
+          ],
+          "matrix": [
+            [
+              30,
+              6
+            ],
+            [
+              9,
+              27
+            ]
+          ],
+          "tn": 30,
+          "fp": 6,
+          "fn": 9,
+          "tp": 27
+        }
+      }
+    },
+    "TF-IDF-LSVM": {
+      "model_name": "TF-IDF-LSVM",
+      "model_family": "TF-IDF Classical",
+      "best_hyperparameters": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 25000,
+        "min_df": 2,
+        "C": 0.25
+      },
+      "tuning_grid_log": [
+        {
+          "ngram_range": [
+            1,
+            1
+          ],
+          "max_features": 25000,
+          "C": 0.25,
+          "val_macro_f1": 0.833333
+        },
+        {
+          "ngram_range": [
+            1,
+            1
+          ],
+          "max_features": 25000,
+          "C": 1.0,
+          "val_macro_f1": 0.847193
+        },
+        {
+          "ngram_range": [
+            1,
+            1
+          ],
+          "max_features": 25000,
+          "C": 4.0,
+          "val_macro_f1": 0.81941
+        },
+        {
+          "ngram_range": [
+            1,
+            1
+          ],
+          "max_features": 50000,
+          "C": 0.25,
+          "val_macro_f1": 0.833333
+        },
+        {
+          "ngram_range": [
+            1,
+            1
+          ],
+          "max_features": 50000,
+          "C": 1.0,
+          "val_macro_f1": 0.847193
+        },
+        {
+          "ngram_range": [
+            1,
+            1
+          ],
+          "max_features": 50000,
+          "C": 4.0,
+          "val_macro_f1": 0.81941
+        },
+        {
+          "ngram_range": [
+            1,
+            2
+          ],
+          "max_features": 25000,
+          "C": 0.25,
+          "val_macro_f1": 0.861111
+        },
+        {
+          "ngram_range": [
+            1,
+            2
+          ],
+          "max_features": 25000,
+          "C": 1.0,
+          "val_macro_f1": 0.861111
+        },
+        {
+          "ngram_range": [
+            1,
+            2
+          ],
+          "max_features": 25000,
+          "C": 4.0,
+          "val_macro_f1": 0.847193
+        },
+        {
+          "ngram_range": [
+            1,
+            2
+          ],
+          "max_features": 50000,
+          "C": 0.25,
+          "val_macro_f1": 0.861111
+        },
+        {
+          "ngram_range": [
+            1,
+            2
+          ],
+          "max_features": 50000,
+          "C": 1.0,
+          "val_macro_f1": 0.861111
+        },
+        {
+          "ngram_range": [
+            1,
+            2
+          ],
+          "max_features": 50000,
+          "C": 4.0,
+          "val_macro_f1": 0.847193
+        }
+      ],
+      "train_time_seconds": 0.2219,
+      "tuning_wall_time_seconds": 0.2087,
+      "peak_ram_mb": 338.48,
+      "num_parameters": 3063,
+      "vocab_size": 3062,
+      "model_disk_mb": 0.0504,
+      "model_rel_path": "artifacts/models/tf_idf_lsvm.joblib",
+      "val_metrics": {
+        "n_samples": 72,
+        "macro_f1": 0.861111,
+        "accuracy": 0.861111,
+        "negative_class_0": {
+          "precision": 0.861111,
+          "recall": 0.861111,
+          "f1": 0.861111,
+          "support": 36
+        },
+        "positive_class_1": {
+          "precision": 0.861111,
+          "recall": 0.861111,
+          "f1": 0.861111,
+          "support": 36
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Negative (0)",
+            "Positive (1)"
+          ],
+          "matrix": [
+            [
+              31,
+              5
+            ],
+            [
+              5,
+              31
+            ]
+          ],
+          "tn": 31,
+          "fp": 5,
+          "fn": 5,
+          "tp": 31
+        }
+      },
+      "test_metrics": {
+        "n_samples": 72,
+        "macro_f1": 0.77709,
+        "accuracy": 0.777778,
+        "negative_class_0": {
+          "precision": 0.75,
+          "recall": 0.833333,
+          "f1": 0.789474,
+          "support": 36
+        },
+        "positive_class_1": {
+          "precision": 0.8125,
+          "recall": 0.722222,
+          "f1": 0.764706,
+          "support": 36
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Negative (0)",
+            "Positive (1)"
+          ],
+          "matrix": [
+            [
+              30,
+              6
+            ],
+            [
+              10,
+              26
+            ]
+          ],
+          "tn": 30,
+          "fp": 6,
+          "fn": 10,
+          "tp": 26
+        }
+      }
+    }
+  },
+  "test_predictions": {
+    "Majority": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "TF-IDF-LR": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "TF-IDF-LSVM": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "test_probabilities": {
+    "Majority": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "TF-IDF-LR": [
+      0.802125,
+      0.564016,
+      0.73714,
+      0.256352,
+      0.792518,
+      0.260006,
+      0.513785,
+      0.436733,
+      0.574225,
+      0.588044,
+      0.659897,
+      0.642218,
+      0.793359,
+      0.165313,
+      0.467131,
+      0.40328,
+      0.376855,
+      0.182175,
+      0.290499,
+      0.317333,
+      0.562835,
+      0.460226,
+      0.427453,
+      0.425444,
+      0.792719,
+      0.686403,
+      0.67336,
+      0.302755,
+      0.477197,
+      0.870352,
+      0.310486,
+      0.368972,
+      0.481454,
+      0.346993,
+      0.38563,
+      0.561085,
+      0.546712,
+      0.614189,
+      0.850367,
+      0.184597,
+      0.410755,
+      0.56272,
+      0.19688,
+      0.612563,
+      0.560121,
+      0.282956,
+      0.344011,
+      0.466912,
+      0.828111,
+      0.422839,
+      0.301161,
+      0.771573,
+      0.276113,
+      0.535556,
+      0.393745,
+      0.396678,
+      0.65595,
+      0.642449,
+      0.74104,
+      0.51104,
+      0.312182,
+      0.504571,
+      0.354927,
+      0.210256,
+      0.346743,
+      0.201575,
+      0.796197,
+      0.081058,
+      0.349351,
+      0.723187,
+      0.504675,
+      0.179448
+    ],
+    "TF-IDF-LSVM": [
+      0.616691,
+      0.523948,
+      0.584564,
+      0.413333,
+      0.608649,
+      0.414178,
+      0.505629,
+      0.476959,
+      0.523996,
+      0.528929,
+      0.552651,
+      0.546858,
+      0.609391,
+      0.368816,
+      0.489064,
+      0.467862,
+      0.457637,
+      0.377687,
+      0.425168,
+      0.436267,
+      0.520575,
+      0.488346,
+      0.473728,
+      0.473463,
+      0.611159,
+      0.564257,
+      0.556811,
+      0.433821,
+      0.493535,
+      0.657207,
+      0.432983,
+      0.457516,
+      0.492346,
+      0.448284,
+      0.462689,
+      0.51759,
+      0.51397,
+      0.537987,
+      0.642257,
+      0.375338,
+      0.468874,
+      0.519937,
+      0.385609,
+      0.538596,
+      0.521132,
+      0.425784,
+      0.445339,
+      0.489117,
+      0.627267,
+      0.477819,
+      0.427419,
+      0.600113,
+      0.418223,
+      0.514638,
+      0.466834,
+      0.464564,
+      0.553659,
+      0.549232,
+      0.586817,
+      0.502128,
+      0.42885,
+      0.501261,
+      0.448541,
+      0.391435,
+      0.445501,
+      0.387407,
+      0.612302,
+      0.307658,
+      0.447806,
+      0.580068,
+      0.499504,
+      0.373255
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "profile": "cpu_benchmark",
+  "max_seq_length": 128,
+  "classical": {
+    "Majority": {
+      "model_rel_path": "artifacts/models/majority_baseline.joblib",
+      "best_hyperparameters": {
+        "strategy": "most_frequent"
+      },
+      "test_macro_f1": 0.333333
+    },
+    "TF-IDF-LR": {
+      "model_rel_path": "artifacts/models/tf_idf_lr.joblib",
+      "best_hyperparameters": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 25000,
+        "min_df": 2,
+        "C": 4.0
+      },
+      "test_macro_f1": 0.791304
+    },
+    "TF-IDF-LSVM": {
+      "model_rel_path": "artifacts/models/tf_idf_lsvm.joblib",
+      "best_hyperparameters": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 25000,
+        "min_df": 2,
+        "C": 0.25
+      },
+      "test_macro_f1": 0.77709
+    }
+  }
+}

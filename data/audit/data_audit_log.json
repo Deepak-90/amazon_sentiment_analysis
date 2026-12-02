@@ -1,0 +1,257 @@
+{
+  "source_name": "Amazon Reviews 2023 (McAuley Lab, UCSD)",
+  "citation": "Hou, Y., Li, J., He, Z., Yan, A., Chen, X. and McAuley, J. (2024) Bridging Language and Items for Retrieval and Recommendation. arXiv:2403.03952.",
+  "licence_terms": "Public academic research dataset hosted by McAuley Lab (UCSD); Amazon retains underlying review copyright; redistributed strictly as de-identified secondary research data without user/product identifiers.",
+  "access_date_utc": "2026-11-02T18:20:11.260141+00:00",
+  "sampling_method_and_limitation": "Streamed directly over HTTPS without full-file download; shuffled within an in-memory buffer of 25,000 records from the beginning of each category stream (not a global uniform sample of the full multi-million category archive). Year distribution (1999-2023) is explicitly documented as a sampling boundary.",
+  "deidentification_and_privacy": {
+    "dropped_fields": [
+      "user_id",
+      "asin",
+      "parent_asin",
+      "title",
+      "images",
+      "helpful_vote",
+      "verified_purchase",
+      "timestamp"
+    ],
+    "retained_fields": [
+      "review_id",
+      "rating",
+      "label",
+      "text",
+      "category",
+      "year"
+    ],
+    "pii_screening_mode": "redact_urls_exclude_contact",
+    "min_words": 5,
+    "min_chars": 20
+  },
+  "total_reviews": 40000,
+  "label_distribution": {
+    "negative_0 (1-2 stars)": 20000,
+    "positive_1 (4-5 stars)": 20000
+  },
+  "star_rating_distribution": {
+    "1.0": 12048,
+    "2.0": 7952,
+    "4.0": 4244,
+    "5.0": 15756
+  },
+  "year_range": {
+    "min": 1999,
+    "max": 2023
+  },
+  "year_distribution": {
+    "1999": 1,
+    "2000": 6,
+    "2001": 11,
+    "2002": 20,
+    "2003": 17,
+    "2004": 30,
+    "2005": 44,
+    "2006": 52,
+    "2007": 64,
+    "2008": 111,
+    "2009": 156,
+    "2010": 231,
+    "2011": 377,
+    "2012": 476,
+    "2013": 1029,
+    "2014": 1465,
+    "2015": 2010,
+    "2016": 2438,
+    "2017": 2719,
+    "2018": 3354,
+    "2019": 4743,
+    "2020": 6272,
+    "2021": 6847,
+    "2022": 6325,
+    "2023": 1202
+  },
+  "word_length_summary": {
+    "mean": 61.13,
+    "std": 89.83,
+    "median": 33.0,
+    "p90": 136.0,
+    "p95": 206.04999999999563,
+    "max": 2833,
+    "pct_over_100_words_approx_128_subwords": 16.01
+  },
+  "per_category_audit": [
+    {
+      "category": "Video_Games",
+      "display_name": "Video Games",
+      "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/review_categories/Video_Games.jsonl.gz",
+      "shuffle_buffer_size": 25000,
+      "seed": 42,
+      "target_negative": 5000,
+      "target_positive": 5000,
+      "raw_records_inspected": 40136,
+      "excluded_malformed_or_missing": 0,
+      "excluded_3star_or_invalid_rating": 3223,
+      "excluded_too_short": 1194,
+      "excluded_pii_contact": 1,
+      "excluded_duplicate_text": 39,
+      "skipped_class_quota_full": 25679,
+      "pii_detections": {
+        "email": 0,
+        "phone": 0,
+        "url": 8,
+        "ip": 1
+      },
+      "retained_negative": 5000,
+      "retained_positive": 5000,
+      "elapsed_seconds": 2.02,
+      "year_min": 1999,
+      "year_max": 2023
+    },
+    {
+      "category": "Grocery_and_Gourmet_Food",
+      "display_name": "Grocery & Gourmet Food",
+      "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/review_categories/Grocery_and_Gourmet_Food.jsonl.gz",
+      "shuffle_buffer_size": 25000,
+      "seed": 1051,
+      "target_negative": 5000,
+      "target_positive": 5000,
+      "raw_records_inspected": 45437,
+      "excluded_malformed_or_missing": 0,
+      "excluded_3star_or_invalid_rating": 3626,
+      "excluded_too_short": 1158,
+      "excluded_pii_contact": 0,
+      "excluded_duplicate_text": 71,
+      "skipped_class_quota_full": 30582,
+      "pii_detections": {
+        "email": 0,
+        "phone": 0,
+        "url": 2,
+        "ip": 0
+      },
+      "retained_negative": 5000,
+      "retained_positive": 5000,
+      "elapsed_seconds": 1.5,
+      "year_min": 2006,
+      "year_max": 2023
+    },
+    {
+      "category": "Cell_Phones_and_Accessories",
+      "display_name": "Cell Phones & Accessories",
+      "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/review_categories/Cell_Phones_and_Accessories.jsonl.gz",
+      "shuffle_buffer_size": 25000,
+      "seed": 2060,
+      "target_negative": 5000,
+      "target_positive": 5000,
+      "raw_records_inspected": 36467,
+      "excluded_malformed_or_missing": 0,
+      "excluded_3star_or_invalid_rating": 2972,
+      "excluded_too_short": 1186,
+      "excluded_pii_contact": 3,
+      "excluded_duplicate_text": 41,
+      "skipped_class_quota_full": 22265,
+      "pii_detections": {
+        "email": 2,
+        "phone": 0,
+        "url": 10,
+        "ip": 2
+      },
+      "retained_negative": 5000,
+      "retained_positive": 5000,
+      "elapsed_seconds": 1.55,
+      "year_min": 2004,
+      "year_max": 2023
+    },
+    {
+      "category": "Beauty_and_Personal_Care",
+      "display_name": "Beauty & Personal Care",
+      "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/review_categories/Beauty_and_Personal_Care.jsonl.gz",
+      "shuffle_buffer_size": 25000,
+      "seed": 3069,
+      "target_negative": 5000,
+      "target_positive": 5000,
+      "raw_records_inspected": 50404,
+      "excluded_malformed_or_missing": 0,
+      "excluded_3star_or_invalid_rating": 4685,
+      "excluded_too_short": 787,
+      "excluded_pii_contact": 1,
+      "excluded_duplicate_text": 33,
+      "skipped_class_quota_full": 34898,
+      "pii_detections": {
+        "email": 1,
+        "phone": 0,
+        "url": 4,
+        "ip": 0
+      },
+      "retained_negative": 5000,
+      "retained_positive": 5000,
+      "elapsed_seconds": 2.14,
+      "year_min": 2005,
+      "year_max": 2023
+    }
+  ],
+  "splits": {
+    "train": {
+      "total": 28000,
+      "by_category_and_label": {
+        "Beauty_and_Personal_Care": {
+          "negative_0": 3500,
+          "positive_1": 3500
+        },
+        "Cell_Phones_and_Accessories": {
+          "negative_0": 3500,
+          "positive_1": 3500
+        },
+        "Grocery_and_Gourmet_Food": {
+          "negative_0": 3500,
+          "positive_1": 3500
+        },
+        "Video_Games": {
+          "negative_0": 3500,
+          "positive_1": 3500
+        }
+      }
+    },
+    "val": {
+      "total": 6000,
+      "by_category_and_label": {
+        "Beauty_and_Personal_Care": {
+          "negative_0": 750,
+          "positive_1": 750
+        },
+        "Cell_Phones_and_Accessories": {
+          "negative_0": 750,
+          "positive_1": 750
+        },
+        "Grocery_and_Gourmet_Food": {
+          "negative_0": 750,
+          "positive_1": 750
+        },
+        "Video_Games": {
+          "negative_0": 750,
+          "positive_1": 750
+        }
+      }
+    },
+    "test": {
+      "total": 6000,
+      "by_category_and_label": {
+        "Beauty_and_Personal_Care": {
+          "negative_0": 750,
+          "positive_1": 750
+        },
+        "Cell_Phones_and_Accessories": {
+          "negative_0": 750,
+          "positive_1": 750
+        },
+        "Grocery_and_Gourmet_Food": {
+          "negative_0": 750,
+          "positive_1": 750
+        },
+        "Video_Games": {
+          "negative_0": 750,
+          "positive_1": 750
+        }
+      }
+    }
+  },
+  "total_pipeline_seconds": 7.76
+}

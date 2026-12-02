@@ -1,0 +1,126 @@
+{
+  "n_test": 6000,
+  "sizes": [
+    500,
+    1000,
+    2000,
+    4000,
+    8000,
+    16000,
+    28000
+  ],
+  "rows": [
+    {
+      "model": "TF-IDF-LR",
+      "n_train": 496,
+      "macro_f1": 0.820285,
+      "accuracy": 0.820333,
+      "fit_seconds": 0.397,
+      "vocab": 4502
+    },
+    {
+      "model": "TF-IDF-LSVM",
+      "n_train": 496,
+      "macro_f1": 0.820931,
+      "accuracy": 0.821,
+      "fit_seconds": 0.348,
+      "vocab": 4502
+    },
+    {
+      "model": "TF-IDF-LR",
+      "n_train": 1000,
+      "macro_f1": 0.846998,
+      "accuracy": 0.847,
+      "fit_seconds": 0.429,
+      "vocab": 8903
+    },
+    {
+      "model": "TF-IDF-LSVM",
+      "n_train": 1000,
+      "macro_f1": 0.84649,
+      "accuracy": 0.8465,
+      "fit_seconds": 0.408,
+      "vocab": 8903
+    },
+    {
+      "model": "TF-IDF-LR",
+      "n_train": 2000,
+      "macro_f1": 0.868164,
+      "accuracy": 0.868167,
+      "fit_seconds": 0.57,
+      "vocab": 16490
+    },
+    {
+      "model": "TF-IDF-LSVM",
+      "n_train": 2000,
+      "macro_f1": 0.867492,
+      "accuracy": 0.8675,
+      "fit_seconds": 0.534,
+      "vocab": 16490
+    },
+    {
+      "model": "TF-IDF-LR",
+      "n_train": 4000,
+      "macro_f1": 0.878318,
+      "accuracy": 0.878333,
+      "fit_seconds": 0.766,
+      "vocab": 25000
+    },
+    {
+      "model": "TF-IDF-LSVM",
+      "n_train": 4000,
+      "macro_f1": 0.877812,
+      "accuracy": 0.877833,
+      "fit_seconds": 0.797,
+      "vocab": 25000
+    },
+    {
+      "model": "TF-IDF-LR",
+      "n_train": 8000,
+      "macro_f1": 0.889156,
+      "accuracy": 0.889167,
+      "fit_seconds": 1.35,
+      "vocab": 25000
+    },
+    {
+      "model": "TF-IDF-LSVM",
+      "n_train": 8000,
+      "macro_f1": 0.888144,
+      "accuracy": 0.888167,
+      "fit_seconds": 1.149,
+      "vocab": 25000
+    },
+    {
+      "model": "TF-IDF-LR",
+      "n_train": 16000,
+      "macro_f1": 0.901493,
+      "accuracy": 0.9015,
+      "fit_seconds": 2.256,
+      "vocab": 25000
+    },
+    {
+      "model": "TF-IDF-LSVM",
+      "n_train": 16000,
+      "macro_f1": 0.902154,
+      "accuracy": 0.902167,
+      "fit_seconds": 1.957,
+      "vocab": 25000
+    },
+    {
+      "model": "TF-IDF-LR",
+      "n_train": 28000,
+      "macro_f1": 0.909332,
+      "accuracy": 0.909333,
+      "fit_seconds": 3.847,
+      "vocab": 25000
+    },
+    {
+      "model": "TF-IDF-LSVM",
+      "n_train": 28000,
+      "macro_f1": 0.91233,
+      "accuracy": 0.912333,
+      "fit_seconds": 3.643,
+      "vocab": 25000
+    }
+  ]
+}
